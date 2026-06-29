@@ -1,0 +1,5 @@
+AKAYOU CLAUDE CODE PERSISTENCE TEST
+UTC-Zeitstempel : 2026-06-29T14:41:21.015396+00:00
+Hostname        : vm
+Arbeitsverz.    : /home/user/claude-code
+Test-ID         : 9c61fee4-88e2-4f4a-8d90-2d479f35296f
